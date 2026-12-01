@@ -1,7 +1,7 @@
 ---
 description: >-
-  A straightforward path for integrating existing Tellor feeds located at
-  feeds.tellor.io
+  A straightforward path for integrating existing Tellor feeds listed at
+  feeds.tellor.io.
 icon: square-poll-horizontal
 ---
 
