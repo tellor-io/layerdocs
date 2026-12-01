@@ -1,5 +1,7 @@
 ---
-description: Integrating existing Tellor feeds located at feeds.tellor.io
+description: >-
+  A straightforward path for integrating existing Tellor feeds located at
+  feeds.tellor.io
 icon: square-poll-horizontal
 ---
 
