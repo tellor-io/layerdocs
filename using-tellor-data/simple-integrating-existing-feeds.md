@@ -1,12 +1,12 @@
 ---
-description: A simple read of existing Tellor feeds.
+description: Integrating existing Tellor feeds located at feeds.tellor.io
 icon: square-poll-horizontal
 ---
 
 # (Simple) Integrating Existing Feeds
 
 {% hint style="warning" %}
-Only read directly from the DataBank contract when the value in your protocol is less than what’s staked on Tellor. Beyond this threshold, increase security and control using [(Advanced) Integrating Tellor Data](integrating-tellor-data.md).
+Only read directly from the DataBank contract when the value in your protocol is less than what’s [staked](https://explorer.tellor.io/) on Tellor. Beyond this threshold, increase security and control using [(Advanced) Integrating Tellor Data](integrating-tellor-data.md).
 {% endhint %}
 
 {% hint style="warning" %}
