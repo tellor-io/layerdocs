@@ -7,7 +7,7 @@ icon: binary-circle-check
 
 ## Prerequisites
 
-You will need a [node that's fully synced](../node-setup/README.md) and [an account that has a balance](../manage-accounts.md) (loya).
+You will need a [node that's fully synced](../node-setup/) and [an account that has a balance](../manage-accounts.md) (loya).
 
 #### Create your Validator:
 
@@ -28,10 +28,10 @@ balance:
 ```
 
 {% hint style="success" %}
-<mark style="color:blue;">**If you need testnet TRB, send us a message in the public**</mark> [<mark style="color:blue;">**Discord**</mark>](https://discord.gg/HX76jMhvG6) <mark style="color:blue;">**(#testing-layer channel)!**</mark> \ <mark style="color:blue;">**Note: You will need to**</mark> [<mark style="color:blue;">**bridge the funds**</mark>](../../bridging-trb/README.md) <mark style="color:blue;">**once they are received on Sepolia.**</mark>
+<mark style="color:blue;">**If you need testnet TRB, send us a message in the public**</mark> [<mark style="color:blue;">**Discord**</mark>](https://discord.gg/HX76jMhvG6) <mark style="color:blue;">**(#testing-layer channel)!**</mark> \ <mark style="color:blue;">**Note: You will need to**</mark> [<mark style="color:blue;">**bridge the funds**</mark>](../../using-tellor-data/bridging-trb/) <mark style="color:blue;">**once they are received on Sepolia.**</mark>
 {% endhint %}
 
-#### 2)  Retrieve your Node's Pubkey
+#### 2) Retrieve your Node's Pubkey
 
 This is a unique identifier for a node running on your computer:
 
@@ -81,13 +81,13 @@ Edit or add the following code. Always double check that the pubkey matches the 
 {% hint style="success" %}
 <mark style="color:blue;">**Important Considerations for your Validator:**</mark>
 
-* <mark style="color:blue;">When creating your validator, be sure that you are NOT choosing an "amount" that is larger than your balance of test-net TRB.</mark>&#x20;
+* <mark style="color:blue;">When creating your validator, be sure that you are NOT choosing an "amount" that is larger than your balance of test-net TRB.</mark>
 * <mark style="color:blue;">TRB has 6 decimals: 1 loya is 0.000001 TRB</mark>
 * <mark style="color:blue;">Note: TRB tokens are used for gas on the layer network. As a validator / reporter you will need to make transactions to send tokens, become a reporter, unjail, etc. When choosing the amount to stake, it is important to reserve some TRB for gas.</mark>
 * <mark style="color:blue;">**Staking on Tellor is limited to 5% of the total staked tokens per 12 hours. You can check the current amount that's allowed to stake**</mark> [<mark style="color:blue;">**here**</mark>](https://explorer.tellor.io)<mark style="color:blue;">**.**</mark>
 {% endhint %}
 
-#### **4)  Create your validator.**
+#### **4) Create your validator.**
 
 Run the following command to create-validator:
 
@@ -112,7 +112,7 @@ If `status: 3,`you are staked and validating!
 {% hint style="info" %}
 If `status` is `1`, It means that you are not bonded. This can happen If you accidentally made your "amount" in step 4 too small. Check that you are staking at least 1 TRB (1000000loya).\
 \
-If `status` is `2`, It means that your validator is jailed. If this happens, check if the node process is running on your host machine.&#x20;
+If `status` is `2`, It means that your validator is jailed. If this happens, check if the node process is running on your host machine.
 {% endhint %}
 
 You can unjail with steps shown in the [next section.](../run-the-data-reporter/)

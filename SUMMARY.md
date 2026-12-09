@@ -4,18 +4,19 @@
 
 * [Introduction](README.md)
 * [Whitepaper](whitepaper.md)
-* [Bridging TRB](bridging-trb/README.md)
-  * [Delegating and Selecting](bridging-trb/delegating-and-selecting.md)
-  * [TRBBridge Contracts Reference](bridging-trb/trbbridge-contracts-reference.md)
-  * [Etherscan Method (Deposits)](bridging-trb/etherscan-method-deposits.md)
-  * [Request a Withdrawal via CLI](bridging-trb/request-a-withdrawal-via-cli.md)
-  * [Manual Generation of Bridge Query Data / IDs](bridging-trb/manual-generation-of-bridge-query-data-ids.md)
+* [Contracts Reference](welcome-to-tellor/contracts-reference.md)
 
 ## Using Tellor Data
 
-* [Contracts Reference](using-tellor-data/contracts-reference.md)
+* [Shepherd](using-tellor-data/shepherd.md)
 * [(Simple) Integrating Existing Feeds](using-tellor-data/simple-integrating-existing-feeds.md)
 * [(Advanced) Integrating Tellor Data](using-tellor-data/integrating-tellor-data.md)
+* [Bridging TRB](using-tellor-data/bridging-trb/README.md)
+  * [Delegating and Selecting](using-tellor-data/bridging-trb/delegating-and-selecting.md)
+  * [TRBBridge Contracts Reference](using-tellor-data/bridging-trb/trbbridge-contracts-reference.md)
+  * [Etherscan Method (Deposits)](using-tellor-data/bridging-trb/etherscan-method-deposits.md)
+  * [Request a Withdrawal via CLI](using-tellor-data/bridging-trb/request-a-withdrawal-via-cli.md)
+  * [Manual Generation of Bridge Query Data / IDs](using-tellor-data/bridging-trb/manual-generation-of-bridge-query-data-ids.md)
 * [Tipping the Tellor Network](using-tellor-data/tipping-the-tellor-network.md)
 * [Relay Data to EVM Chains](using-tellor-data/relay-data-to-evm-chains.md)
 * [Integrate Tellor on a New Chain](using-tellor-data/integrate-tellor-on-a-new-chain.md)

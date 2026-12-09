@@ -15,4 +15,4 @@ _**This tool can be used to generate many different types of Query Data and Quer
 
 See image below:
 
-<figure><img src="../.gitbook/assets/Screenshot From 2025-04-01 21-18-22.png" alt=""><figcaption><p>Great!</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot From 2025-04-01 21-18-22.png" alt=""><figcaption><p>Great!</p></figcaption></figure>

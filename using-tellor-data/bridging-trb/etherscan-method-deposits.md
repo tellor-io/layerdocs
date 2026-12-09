@@ -10,7 +10,7 @@ _**Bridge requests can usually be sent to Tellor via**_ [_**https://hub.tellor.i
 
 Navigate to the TRB [contract](trbbridge-contracts-reference.md)'s contract tab. Click the button for "Write as Proxy" (image below)
 
-<figure><img src="../.gitbook/assets/Screenshot From 2025-11-17 12-15-14.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Screenshot From 2025-11-17 12-15-14.png" alt=""><figcaption></figcaption></figure>
 
 On the Contracts tab, click on function `2. approve`\
 Set spender to be the [bridge contract address](trbbridge-contracts-reference.md).

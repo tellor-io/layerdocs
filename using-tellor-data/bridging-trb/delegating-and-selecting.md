@@ -1,6 +1,5 @@
 ---
 description: Earn staking rewards on Tellor Layer without running a validator or reporter.
-icon: hand-coins
 ---
 
 # Delegating and Selecting
@@ -8,7 +7,7 @@ icon: hand-coins
 There are many ways to participate and earn as part of the Tellor system. The first step is bridging TRB to the chain via the [decentralized bridge](https://hub.tellor.io/). Deposits and withdrawals have a **12–14 hour delay**.
 
 {% hint style="info" %}
-Don't have TRB on Tellor Layer yet? Follow the [Bridging TRB](README.md) guide first.
+Don't have TRB on Tellor Layer yet? Follow the [Bridging TRB](./) guide first.
 {% endhint %}
 
 Once your TRB has arrived on Tellor Layer, you can earn rewards **without running any infrastructure of your own**. You do this in two steps:
@@ -28,8 +27,8 @@ Please choose a **small or medium sized validator** to help keep the chain opera
 
 To delegate from the command line:
 
-{% content-ref url="../command-line-usage/leveraging-layerd/delegate-to-a-validator.md" %}
-[delegate-to-a-validator.md](../command-line-usage/leveraging-layerd/delegate-to-a-validator.md)
+{% content-ref url="../../command-line-usage/leveraging-layerd/delegate-to-a-validator.md" %}
+[delegate-to-a-validator.md](../../command-line-usage/leveraging-layerd/delegate-to-a-validator.md)
 {% endcontent-ref %}
 
 ## Step 2: Select a reporter
@@ -42,8 +41,8 @@ Be sure to choose a **small or medium sized reporter** so that the network stays
 
 To select a reporter from the command line:
 
-{% content-ref url="../command-line-usage/leveraging-layerd/select-a-reporter.md" %}
-[select-a-reporter.md](../command-line-usage/leveraging-layerd/select-a-reporter.md)
+{% content-ref url="../../command-line-usage/leveraging-layerd/select-a-reporter.md" %}
+[select-a-reporter.md](../../command-line-usage/leveraging-layerd/select-a-reporter.md)
 {% endcontent-ref %}
 
 ## Unstaking and switching
@@ -74,10 +73,10 @@ To change reporters without unstaking, submit a `switch-reporter` transaction po
 
 The live Tellor operator dashboard is useful for modeling, tracking, sources, and links:
 
-**[operator.tellor.io/?tab=tracker](https://operator.tellor.io/?tab=tracker)**
+[**operator.tellor.io/?tab=tracker**](https://operator.tellor.io/?tab=tracker)
 
 The **MODELER** tab has a tool for calculating projected rewards from historical data before you commit your stake.
 
 {% hint style="info" %}
-Ready to go further? Running your own validator or reporter is covered under [Running Tellor](../running-tellor/getting_started.md).
+Ready to go further? Running your own validator or reporter is covered under [Running Tellor](../../running-tellor/getting_started.md).
 {% endhint %}

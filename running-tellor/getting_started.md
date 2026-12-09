@@ -7,8 +7,8 @@ icon: mug-hot
 
 If you want to learn how to run a tellor node, validator, and/or reporter, you are in the right place!
 
-{% content-ref url="../bridging-trb/" %}
-[bridging-trb](../bridging-trb/)
+{% content-ref url="../using-tellor-data/bridging-trb/" %}
+[bridging-trb](../using-tellor-data/bridging-trb/)
 {% endcontent-ref %}
 
 {% content-ref url="node-setup-quick-start.md" %}

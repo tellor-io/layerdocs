@@ -1,6 +1,6 @@
 # Delegate to a Validator
 
-This is the command for stakers who delegate their stake to a validator instead of running one. For the full staking walkthrough (and how to choose a validator), see [Delegating and Selecting](../../bridging-trb/delegating-and-selecting.md).
+This is the command for stakers who delegate their stake to a validator instead of running one. For the full staking walkthrough (and how to choose a validator), see [Delegating and Selecting](../../using-tellor-data/bridging-trb/delegating-and-selecting.md).
 
 {% code overflow="wrap" %}
 ```sh

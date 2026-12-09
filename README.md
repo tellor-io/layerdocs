@@ -53,6 +53,6 @@ Reporters are individuals who read data from the internet (and/or any"real world
 
 You don't have to run any infrastructure to earn. Bridge your TRB to the chain, then delegate to a validator and select a reporter:
 
-{% content-ref url="bridging-trb/delegating-and-selecting.md" %}
-[delegating-and-selecting.md](bridging-trb/delegating-and-selecting.md)
+{% content-ref url="using-tellor-data/bridging-trb/delegating-and-selecting.md" %}
+[delegating-and-selecting.md](using-tellor-data/bridging-trb/delegating-and-selecting.md)
 {% endcontent-ref %}

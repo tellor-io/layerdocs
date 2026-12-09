@@ -1,6 +1,6 @@
 # Select a Reporter
 
-This is the command for stakers who back a reporter of their choice. For the full staking walkthrough (and how to choose a reporter), see [Delegating and Selecting](../../bridging-trb/delegating-and-selecting.md).
+This is the command for stakers who back a reporter of their choice. For the full staking walkthrough (and how to choose a reporter), see [Delegating and Selecting](../../using-tellor-data/bridging-trb/delegating-and-selecting.md).
 
 {% code overflow="wrap" %}
 ```sh
